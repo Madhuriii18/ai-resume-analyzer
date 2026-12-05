@@ -1,9 +1,9 @@
+
 # AI Resume Analyzer
 
 An AI-based Resume Analyzer that compares a resume with a job description and calculates a matching score.
 
 ## Features
-
 - Upload resume in PDF format
 - Extract text from resume
 - Compare resume with job description
@@ -13,7 +13,6 @@ An AI-based Resume Analyzer that compares a resume with a job description and ca
 - Provide useful resume improvement suggestions
 
 ## Technologies Used
-
 - Python
 - Flask
 - PyPDF2
@@ -24,19 +23,19 @@ An AI-based Resume Analyzer that compares a resume with a job description and ca
 - CSS
 
 ## Project Structure
-
 ```text
 ai-resume-analyzer/
-│
 ├── app.py
 ├── analyzer.py
 ├── requirements.txt
 ├── README.md
-│
 ├── templates/
 │   └── index.html
-│
 └── static/
-    └──## Project Screenshot
+    └── style.css
+```
 
-![AI Resume Analyzer](screenshot.png) style.css
+## Project Screenshot
+
+![AI Resume Analyzer](screenshot.png)
+
