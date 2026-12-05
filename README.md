@@ -37,4 +37,6 @@ ai-resume-analyzer/
 │   └── index.html
 │
 └── static/
-    └── style.css
+    └──## Project Screenshot
+
+![AI Resume Analyzer](screenshot.png) style.css
