@@ -37,5 +37,5 @@ ai-resume-analyzer/
 
 ## Project Screenshot
 
-![AI Resume Analyzer](screenshot.png)
+![AI Resume Analyzer](Screenshot_20261205-105451.jpg)
 
